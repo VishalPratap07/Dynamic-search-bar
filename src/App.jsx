@@ -1,15 +1,14 @@
-import { useState } from 'react'
-import './App.css'
-import Search from './Components/Search'
-
-function App() {
-  const [count, setCount] = useState(0)
-
+import React from 'react'
+import Search from './Components/Search.jsx'
+const App
+  = () => {
   return (
-  <div style={ {backgroundColor: "grey", height:"100vh",width:"100vw",}}>
+    
+  <div style={ {backgroundColor: "grey", height:"100vh",width:"100vw",display:"flex",justifyContent:"center",paddingTop:"20px"} }>
     <Search/>
-    </div>
+  </div>
   )
 }
+
 
 export default App
